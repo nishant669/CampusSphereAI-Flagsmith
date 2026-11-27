@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <img src="docs/banner.svg" alt="CampusSphere AI Animated Banner" width="100%" />
 
   <br />
@@ -22,7 +22,7 @@
 
 **CampusSphere AI** is a full-stack academic ERP and student success platform enhanced with **Flagsmith Feature Flags and Bayesian Experimentation**.
 
-Educational portals typically deploy student-facing AI assistants based on guesswork—burying assistants inside secondary tabs, displaying passive low-attendance warnings, and defaulting to generic one-size-fits-all response formats. Built for the **WeMakeDevs × Flagsmith Toggle Wars Hackathon (Track 01 — Test Something Real)**, CampusSphere AI transforms three core product assumptions into live, multivariate experiments backed by Flagsmith's Bayesian stats engine.
+Educational portals typically deploy student-facing AI assistants based on guessworkâ€”burying assistants inside secondary tabs, displaying passive low-attendance warnings, and defaulting to generic one-size-fits-all response formats. Built for the **WeMakeDevs Ã— Flagsmith Toggle Wars Hackathon (Track 01 â€” Test Something Real)**, CampusSphere AI transforms three core product assumptions into live, multivariate experiments backed by Flagsmith's Bayesian stats engine.
 
 ---
 
@@ -30,7 +30,7 @@ Educational portals typically deploy student-facing AI assistants based on guess
 
 ```mermaid
 flowchart LR
-    A[Role-Based Portal<br/>Student • Faculty • Director/HOD] -->|Evaluate Multivariate Flags| B[Flagsmith Cloud SDK]
+    A[Role-Based Portal<br/>Student â€¢ Faculty â€¢ Director/HOD] -->|Evaluate Multivariate Flags| B[Flagsmith Cloud SDK]
     A -->|Academic & AI Requests| C[Express.js REST API]
     C -->|Fetch Attendance, SGPA & Marks| D[(MongoDB)]
     C -->|Dynamic Prompt Variant| E[Multi-Provider AI Service]
